@@ -8,10 +8,13 @@ Reviewed official OpenAI, Anthropic, Google and Agent Skills documentation. Adde
 
 ## Prioritized backlog
 1. Completed: dated provider documentation review and pilot instructions.
-2. Add six scenario benchmarks and rubric, including prompt-injection and missing-evidence cases.
+2. Completed: six scenario benchmarks and rubric, including prompt-injection and missing-evidence cases.
 3. Add reproducible static checks for snapshot drift, links, frontmatter and benchmark structure.
 4. Run available tests; record actual results and external-provider access limits.
 5. Prepare release packaging workflow, but withhold distribution until license selected.
 6. Consider minimal machine-readable controls only if benchmarks show a need.
 
 Open decision: publication license. No change to licensing, no external accounts or paid services.
+
+## 2026-12-10 — benchmark draft
+Added six reproducible scenario fixtures and a manual evaluation rubric with critical failure gates. Fixture checks passed: six cases, unique IDs, three criteria per case, nonempty prompts, all four workflows represented. No behavioral or external-provider execution claimed. Next: reproducible static checker and actual model pilot where available.

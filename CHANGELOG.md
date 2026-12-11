@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added six scenario benchmarks and evidence-based scoring protocol; model runs pending.
+
 - Documented provider-specific pilot routes and account restrictions; native execution not yet tested.
 - Removed nonportable relative links from the bundled framework snapshot.
 
