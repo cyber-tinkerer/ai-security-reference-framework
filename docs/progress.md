@@ -9,7 +9,7 @@ Reviewed official OpenAI, Anthropic, Google and Agent Skills documentation. Adde
 ## Prioritized backlog
 1. Completed: dated provider documentation review and pilot instructions.
 2. Completed: six scenario benchmarks and rubric, including prompt-injection and missing-evidence cases.
-3. Add reproducible static checks for snapshot drift, links, frontmatter and benchmark structure.
+3. Completed: offline structural checker; full Python execution and CI remain pending.
 4. Run available tests; record actual results and external-provider access limits.
 5. Prepare release packaging workflow, but withhold distribution until license selected.
 6. Consider minimal machine-readable controls only if benchmarks show a need.
@@ -18,3 +18,6 @@ Open decision: publication license. No change to licensing, no external accounts
 
 ## 2026-12-10 — benchmark draft
 Added six reproducible scenario fixtures and a manual evaluation rubric with critical failure gates. Fixture checks passed: six cases, unique IDs, three criteria per case, nonempty prompts, all four workflows represented. No behavioral or external-provider execution claimed. Next: reproducible static checker and actual model pilot where available.
+
+## 2026-12-11 — structural verification
+Checker published in 2cde88a628fbcb629efc206bd300310ae4009f17. Independently reimplemented its 17 structural assertions in JavaScript against files fetched at that exact commit; all 17 passed, including four snapshot markers and parity checks, 324 unique intersections, skill metadata and references, and six benchmark fixtures. CSV identifiers were checked using comma splitting, not a full CSV parser. This is not execution of the Python checker or model behavioral validation. Main branch returned; no open issues or PRs returned. Next: execute Python checker and integrate CI subject to no-cost constraints.
