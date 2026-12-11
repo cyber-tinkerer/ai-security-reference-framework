@@ -1,16 +1,24 @@
-# AI Security Reference Framework (AISRF)
+# AI Security Reference Framework (AISuRF)
 
 **Trusted AI at Any Scale**
 
-Version: **0.1.0 — proposed community review draft**
+Version: **0.1.1 — proposed community review draft**
 
-AISRF is a vendor-neutral, technology-independent reference framework for designing, assessing and continuously improving the security of AI systems throughout their lifecycle.
+AISuRF is a vendor-neutral, technology-independent reference framework for designing, assessing and continuously improving the security of AI systems throughout their lifecycle.
+
+## Use AISuRF
+
+**Describe your AI security challenge. Get prioritized actions and evidence requirements.**
+
+[Start with your preferred AI assistant](USE-AISURF.md) · [Portable skill source](skills/aisurf/SKILL.md)
+
+No need to learn the cube first. Native provider integrations are pending verification.
 
 ## Scope: Security for AI
 
-AISRF protects AI systems themselves: models, data, agents, identities, tools, workloads, policies, dependencies and execution environments. It applies to individuals, startups, engineering teams, research institutions and organizations of any size. It covers traditional ML, generative AI and autonomous systems. Using AI to secure other systems is outside scope as a security function; securing those AI-powered security systems is in scope.
+AISuRF protects AI systems themselves: models, data, agents, identities, tools, workloads, policies, dependencies and execution environments. It applies to individuals, startups, engineering teams, research institutions and organizations of any size. It covers traditional ML, generative AI and autonomous systems. Using AI to secure other systems is outside scope as a security function; securing those AI-powered security systems is in scope.
 
-AISRF complements conventional cybersecurity, privacy, governance, regulatory compliance and functional safety frameworks. It is not a certification scheme, exhaustive control catalog or established industry standard.
+AISuRF complements conventional cybersecurity, privacy, governance, regulatory compliance and functional safety frameworks. It is not a certification scheme, exhaustive control catalog or established industry standard.
 
 ## Three interconnected models
 

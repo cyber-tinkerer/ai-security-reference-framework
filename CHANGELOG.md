@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.1 — operational draft
+
+- Adopted AISuRF branding without changing canonical axes or repository URL.
+- Added portable prompt, skill source and assessment/design/comparison/validation workflows.
+- Added evidence rules and project backlog. Provider compatibility and license remain pending.
+
+
 ## 0.1.0 — proposed initial community review draft
 
 - Scope limited to Security for AI.
