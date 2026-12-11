@@ -21,6 +21,6 @@ Examples: compare Noma, Zenity and Straiker; secure a coding agent; assess a RAG
 
 ## Skill source
 
-[SKILL.md](skills/aisurf/SKILL.md) and its [framework](skills/aisurf/references/framework.md) and [workflow](skills/aisurf/references/workflows.md) references form the portable draft. Provider-specific installation and compatibility verification are pending. The prompt is a generic starting point, not a verified native integration. No API key or hosted service is required for the prompt itself; assistant access and features vary.
+[SKILL.md](skills/aisurf/SKILL.md) and its [framework](skills/aisurf/references/framework.md) and [workflow](skills/aisurf/references/workflows.md) references form the portable draft. [Provider compatibility and pilot setup](docs/provider-compatibility.md) describes documented ChatGPT, Claude and Gemini routes; native installation remains untested. The prompt is a generic starting point, not a verified native integration. No API key or hosted service is required for the prompt itself; assistant access and features vary.
 
 License selection remains pending. Public source availability does not grant redistribution rights. No installable release packages are being distributed yet.

@@ -36,7 +36,7 @@ Modes are descriptive, not ordinal risk scores. An orchestrator may have less pr
 
 Consider data sensitivity, privilege, business criticality, exposure, reversibility, blast radius, persistence, regulatory obligations and physical impact. Apply relevant controls throughout research, data acquisition, training, development, testing, deployment, operation and retirement. Lifecycle stages are cross-cutting considerations rather than another mandatory cube axis.
 
-See [functional domains](domains.md) and [scenarios](../examples/scenarios.md).
+See the functional domains section below and the canonical repository's examples/scenarios.md.
 
 ---
 
@@ -93,7 +93,7 @@ Report coverage and the number of unknown and non-applicable entries separately.
 
 Example measures: inventory coverage, unauthorized-action rejection rate in scoped tests, enforcement coverage, policy bypass test results, remediation time, evidence completeness and control regression rate. Define each denominator, scope, time window and acceptable threshold locally.
 
-Use the [CSV assessment worksheet](../templates/assessment.csv).
+Use the canonical repository's templates/assessment.csv worksheet when available.
 
 ---
 

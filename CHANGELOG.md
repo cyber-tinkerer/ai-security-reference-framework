@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Documented provider-specific pilot routes and account restrictions; native execution not yet tested.
+- Removed nonportable relative links from the bundled framework snapshot.
+
 ## 0.1.1 — operational draft
 
 - Adopted AISuRF branding without changing canonical axes or repository URL.
