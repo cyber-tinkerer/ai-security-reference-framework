@@ -9,8 +9,8 @@ Reviewed official OpenAI, Anthropic, Google and Agent Skills documentation. Adde
 ## Prioritized backlog
 1. Completed: dated provider documentation review and pilot instructions.
 2. Completed: six scenario benchmarks and rubric, including prompt-injection and missing-evidence cases.
-3. Completed: offline structural checker; full Python execution and CI remain pending.
-4. Run available tests; record actual results and external-provider access limits.
+3. Completed: offline structural checker, native Python run and CI workflow implementation.
+4. Run a behavioral pilot with the six benchmark cases and record provider access limits.
 5. Prepare release packaging workflow, but withhold distribution until license selected.
 6. Consider minimal machine-readable controls only if benchmarks show a need.
 
@@ -21,3 +21,16 @@ Added six reproducible scenario fixtures and a manual evaluation rubric with cri
 
 ## 2026-12-11 — structural verification
 Checker published in 2cde88a628fbcb629efc206bd300310ae4009f17. Independently reimplemented its 17 structural assertions in JavaScript against files fetched at that exact commit; all 17 passed, including four snapshot markers and parity checks, 324 unique intersections, skill metadata and references, and six benchmark fixtures. CSV identifiers were checked using comma splitting, not a full CSV parser. This is not execution of the Python checker or model behavioral validation. Main branch returned; no open issues or PRs returned. Next: execute Python checker and integrate CI subject to no-cost constraints.
+
+## 2026-12-12 — native Python verification and CI
+
+Reviewed and committed the development instructions in `19ce8c7`. With the checker and inputs unchanged from `b980b30`, ran these commands locally from the repository root.
+
+| Command | Result | Exit code |
+|---|---|---|
+| `python3 --version` | Python 3.12.14 | 0 |
+| `python3 tests/check_consistency.py` | 17 passed, 0 failed | 0 |
+
+The checks covered eight snapshot assertions, all 324 unique cube intersections, five skill metadata and reference assertions, and three checks of the six benchmark fixtures across four workflows. This run provides structural evidence only. No model responses or independent assessments were evaluated.
+
+Added GitHub Actions for pushes to main, pull requests targeting main and manual dispatch. Verified the [checkout settings](https://github.com/actions/checkout/tree/3d3c42e5aac5ba805825da76410c181273ba90b1) and [standard public repository runner](https://docs.github.com/en/actions/reference/runners/github-hosted-runners). Hosted results are tracked separately in the pull request checks.
