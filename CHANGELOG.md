@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Added an offline paired benchmark harness, manual response import and rubric validation for all six scenarios. Behavioral evidence is pending.
 - Added repository development instructions and automated structural checks for main pushes, pull requests targeting main and manual runs.
 - Ran `python3 tests/check_consistency.py` locally with Python 3.12.14. All 17 structural checks passed (exit 0). Model behavior remains untested.
 
