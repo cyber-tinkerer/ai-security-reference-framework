@@ -34,3 +34,20 @@ Reviewed and committed the development instructions in `19ce8c7`. With the check
 The checks covered eight snapshot assertions, all 324 unique cube intersections, five skill metadata and reference assertions, and three checks of the six benchmark fixtures across four workflows. This run provides structural evidence only. No model responses or independent assessments were evaluated.
 
 Added GitHub Actions for pushes to main, pull requests targeting main and manual dispatch. Verified the [checkout settings](https://github.com/actions/checkout/tree/3d3c42e5aac5ba805825da76410c181273ba90b1) and [standard public repository runner](https://docs.github.com/en/actions/reference/runners/github-hosted-runners). Hosted results are tracked separately in the pull request checks.
+
+## 2026-12-12 — paired behavioral pilot infrastructure
+
+Confirmed PR #1 merged at `6e72df2` and its main workflow succeeded. Local Python
+3.12.14 ran `python3 tests/check_consistency.py` on that revision and on
+`57fecdc` (17/17 each, exit 0). On the latter revision,
+`python3 -B -m unittest discover -s tests -p "test_pilot.py" -v` passed 9/9
+(exit 0), including critical overrides, missing evidence and invalid scores.
+An offline CLI smoke test with D set to a fresh temporary directory ran
+`python3 tests/pilot.py prepare "$D/trial" --trial 1 --provider unavailable --model unavailable --settings offline --limitations 'CLI smoke test only'`
+(exit 0) and `python3 tests/pilot.py report "$D/trial"` (expected exit 2).
+All six baseline and six assisted slots were NOT RUN.
+
+No authorized no-cost model interface with independent fresh sessions was
+identified. No inference, behavioral scores or independent validation occurred.
+Next, follow the [manual collection protocol](../tests/README.md#paired-pilot-offline-python-39)
+and obtain blinded review for paired responses.
